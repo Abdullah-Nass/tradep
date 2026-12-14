@@ -21,7 +21,7 @@ export default function ArticlesModal() {
   const { t: tCommon } = useTranslation("common");
   const [open, setOpen] = useState(false);
   const queryClient = useQueryClient();
-  const { user, loading } = useAuth();
+  const { profile, loading } = useAuth();
 
   const {
     register,
@@ -58,7 +58,7 @@ export default function ArticlesModal() {
     createMutation.mutate(data);
   };
   if (loading) return null;
-  if (!user) return <LoginOptions isSmall={false} />;
+  if (!profile) return <LoginOptions isSmall={false} />;
   return (
     <>
       <CustomModal
