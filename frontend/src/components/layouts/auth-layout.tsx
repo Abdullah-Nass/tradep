@@ -4,11 +4,11 @@ import { usePageMeta } from "../../hooks/use-page-meta";
 import { useAuth } from "../../contexts/AuthContext";
 
 export default function AuthLayout() {
-  const { user, loading } = useAuth();
+  const { profile, loading } = useAuth();
   usePageMeta();
 
   if (loading) return null;
-  if (user) {
+  if (profile) {
     return <Navigate to="/" replace />;
   }
   return (
