@@ -34,8 +34,7 @@ export function AuthProvider({ children }: AuthProviderProps) {
       }
 
       try {
-        const token = await firebaseUser.getIdToken();
-        const userProfile = await authApi.getMe(token);
+        const userProfile = await authApi.getMe();
 
         if (active && currentRequestId === requestId) {
           setProfile(userProfile);
