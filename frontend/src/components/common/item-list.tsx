@@ -39,7 +39,6 @@ export default function ItemList({
       </div>
     );
   }
-  console.log(items);
   return (
     <div className="container py-5">
       <div className="row g-4 py-5 row-cols-1 row-cols-md-2 row-cols-lg-3">
