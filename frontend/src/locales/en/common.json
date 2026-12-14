@@ -1,0 +1,81 @@
+{
+  "site_title": "A website for Translation department students",
+  "author": "Abdullah Naser",
+  "credits": "Credits to",
+  "all_rights_reserved": "All Rights Reserved",
+  "loading": "Loading...",
+  "nav": {
+    "home": "Home",
+    "study_plan": "Study Plan",
+    "faculty": "Department Members",
+    "faculty_emails": "Department Members eMails",
+    "about": "About",
+    "about_department": "About Translation Department",
+    "dashboard": "Dashboard",
+    "account": "Your account"
+  },
+  "flags": {
+    "en": "English Language Flag",
+    "ar": "Arabic Language Flag"
+  },
+  "actions": {
+    "visit": "Visit",
+    "read_more": "Read More",
+    "read_article": "Read Article",
+    "download": "Download",
+    "download_pdf": "Download the tree plan as PDF",
+    "go_home": "Go to Home Page",
+    "cancel": "Cancel",
+    "close": "Close",
+    "submitting": "Submitting..."
+  },
+  "auth": {
+    "title": "Welcome back",
+    "subtitle": "Login to your account to continue",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "google": "Login with Google",
+    "or": "or",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create new account",
+    "signUp": "Sign Up",
+    "signup_title": "Create account",
+    "signup_subtitle": "Join us to get started",
+    "confirm_password": "Confirm Password",
+    "haveAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "signup_success": "Account created successfully",
+    "logout": "Logout",
+    "logged_out": "Logged out successfully",
+    "login_success": "Login successful",
+    "login_description": "Sign in to access your personalized dashboard, save favorite materials, and join study groups.",
+    "signup_description": "Create your free account to unlock all features: download materials, join groups, submit articles, and track your study progress.",
+    "errors": {
+      "invalid_email": "Please enter a valid email address",
+      "invalid_credentials": "Invalid email or password.",
+      "user_not_found": "No account found with this email address.",
+      "wrong_password": "Incorrect password. Please try again.",
+      "password_short": "Password must be at least 8 characters",
+      "user_disabled": "This account has been disabled.",
+      "email_already_in_use": "An account with this email already exists.",
+      "account_exists": "An account with this email already exists.",
+      "weak_password": "Password is too weak. Please choose a stronger password.",
+      "too_many_requests": "Too many failed attempts. Please try again later.",
+      "network_error": "Network error. Please check your connection and try again.",
+      "popup_closed": "The login window was closed before completing.",
+      "popup_cancelled": "The login popup was cancelled.",
+      "login_failed": "Invalid email or password. Please try again.",
+      "passwords_do_not_match": "Passwords do not match.",
+      "signup_failed": "Signup failed. Please try again."
+    }
+  },
+  "errors": {
+    "not_found_title": "404 - Page Not Found",
+    "not_found_desc": "Sorry, the page you're looking for doesn't exist or has been moved.",
+    "errorOccurred": "An unexpected error occurred! Try again.",
+    "emptyPage": "This page is currently empty!",
+    "adminOnly": "This page is only for Admins!"
+  },
+  "noArticles": "No articles found."
+}

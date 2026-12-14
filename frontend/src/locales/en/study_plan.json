@@ -1,0 +1,22 @@
+{
+  "title": "Study Plan",
+  "description": "View the Translation Department study plans at Yarmouk University, including mandatory and elective course trees for different academic years.",
+  "view_title": "Study Plan Details",
+  "view_description": "View detailed course tree plan for Translation Department at Yarmouk University. Browse mandatory and elective courses by era and category.",
+  "tree_plans_title": "Tree Plans",
+  "dept_tree_plan": "Translation Department Tree Plan",
+  "pre_2023": {
+    "mandatory_title": "Mandatory Courses Tree Plan: Before 2023",
+    "mandatory_desc": "Translation Department Mandatory Courses Tree Plan: before 2023. Yarmouk University",
+    "elective_title": "Elective Courses Tree Plan: Before 2023",
+    "elective_desc": "Translation Department Elective Courses Tree Plan: before 2023. 2022. Yarmouk University",
+    "section_title": "Courses Tree Plan: Before 2023"
+  },
+  "post_2023": {
+    "mandatory_title": "Mandatory Courses Tree Plan: 2023",
+    "mandatory_desc": "Translation Department Mandatory Courses Tree Plan: 2023. Yarmouk University",
+    "elective_title": "Elective Courses Tree Plan: 2023",
+    "elective_desc": "Translation Department Elective Courses Tree Plan: 2023. Yarmouk University",
+    "section_title": "Courses Tree Plan: 2023"
+  }
+}

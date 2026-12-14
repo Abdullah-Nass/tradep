@@ -1,0 +1,69 @@
+# Root .gitignore for TradeP monorepo
+
+# Dependencies
+**/node_modules
+
+# Build outputs
+**/dist
+**/build
+*.tsbuildinfo
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Test coverage
+**/coverage
+**/.nyc_output
+
+# IDEs and editors
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Temp directories
+.temp
+.tmp
+
+# Secrets (backend)
+backend/secrets/
+
+# Vite/React specific (frontend)
+frontend/dist-ssr
+frontend/*.local
+
+# Turbo / Nx cache (if used)
+.turbo
+.nx

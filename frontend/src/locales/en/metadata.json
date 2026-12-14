@@ -1,0 +1,66 @@
+{
+  "home": {
+    "title": "Translation Department Website",
+    "description": "An educational website for Translation students at Yarmouk University. Find book summaries, course materials, student groups, and faculty information."
+  },
+  "faculty": {
+    "title": "Department Members",
+    "description": "Meet the faculty members of the Translation and Interpretation Department at Yarmouk University. Find their contact information, research interests, and office hours.",
+    "about_title": "About Translation Department",
+    "about_description": "Learn about the Translation Department at Yarmouk University: its history, vision, mission, and academic goals since its establishment in 2008."
+  },
+  "study_plan": {
+    "title": "Study Plan",
+    "description": "View the Translation Department study plans at Yarmouk University, including mandatory and elective course trees for different academic years.",
+    "view_title": "Study Plan Details",
+    "view_description": "View detailed course tree plan for Translation Department at Yarmouk University. Browse mandatory and elective courses by era and category.",
+    "pre_2023": {
+      "mandatory_title": "Mandatory Courses Tree Plan: Before 2023",
+      "mandatory_desc": "Translation Department Mandatory Courses Tree Plan: before 2023. Yarmouk University",
+      "elective_title": "Elective Courses Tree Plan: Before 2023",
+      "elective_desc": "Translation Department Elective Courses Tree Plan: before 2023. 2022. Yarmouk University"
+    },
+    "post_2023": {
+      "mandatory_title": "Mandatory Courses Tree Plan: 2023",
+      "mandatory_desc": "Translation Department Mandatory Courses Tree Plan: 2023. Yarmouk University",
+      "elective_title": "Elective Courses Tree Plan: 2023",
+      "elective_desc": "Translation Department Elective Courses Tree Plan: 2023. Yarmouk University"
+    }
+  },
+  "categories": {
+    "mandatory_books": "Mandatory Books",
+    "mandatory_books_desc": "An educational website for Translation Department students at Yarmouk University: Discover a wide range of translation books and academic references for mandatory department courses. Save time with comprehensive educational resources ready for free download to support your studies.",
+    "elective_books": "Elective Books",
+    "elective_books_desc": "An educational website for Translation Department students at Yarmouk University: Discover a wide range of translation books and academic references for elective department courses. Save time with comprehensive educational resources ready for free download to support your studies.",
+    "tenses_rule_books": "Tenses Rule - Translation Department Summaries",
+    "tenses_rule_desc": "Course summaries for the Translation Department at Yarmouk University. Tenses Rule. Yarmouk University Translation Department books. Book downloads.",
+    "mandatory_groups": "Mandatory Groups",
+    "mandatory_groups_desc": "An educational website for Translation Department students at Yarmouk University: Join dedicated WhatsApp groups for mandatory department courses. Connect with your peers, share resources, and discuss educational topics to enhance your studies.",
+    "elective_groups": "Elective Groups",
+    "elective_groups_desc": "An educational website for Translation Department students at Yarmouk University: Join dedicated WhatsApp groups for elective department courses. Connect with your peers, share resources, and discuss educational topics to enhance your studies."
+  },
+  "articles": {
+    "semantics": {
+      "title": "Semantics and Pragmatics",
+      "description": "Explore the difference between Semantics and Pragmatics for Translation students. Understand literal meaning vs. contextual meaning in language."
+    },
+    "morphemes": {
+      "title": "Morphemes vs. Lexemes",
+      "description": "Learn the distinction between Morphemes and Lexemes for Translation studies. Understand the smallest meaningful units and dictionary headwords."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Admin panel for managing Translation Department website content. Add and manage course materials, student groups, and articles."
+  },
+  "auth": {
+    "title": "Welcome back",
+    "subtitle": "Login to your account to continue",
+    "signup_title": "Create account",
+    "signup_subtitle": "Join us to get started"
+  },
+  "errors": {
+    "not_found_title": "404 - Page Not Found",
+    "not_found_desc": "Sorry, the page you're looking for doesn't exist or has been moved."
+  }
+}

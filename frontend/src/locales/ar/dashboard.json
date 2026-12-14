@@ -1,0 +1,66 @@
+{
+  "title": "لوحة التحكم",
+  "description": "لوحة إدارة لمحتوى موقع قسم الترجمة. أضف وإدارة المواد التعليمية، المجموعات الطلابية، والمقالات.",
+  "admin_panel_title": "لوحة الإدارة",
+  "manage_material": "إدارة المواد",
+  "manage_groups": "إدارة المجموعات",
+  "manage_articles": "إدارة المقالات",
+  "material_desc": "إدارة الكتب والملخصات والمواد التعليمية للقسم.",
+  "groups_desc": "إدارة المجموعات الطلابية.",
+  "articles_desc": "إدارة المقالات المقدمة من المستخدمين.",
+  "actions": {
+    "add_material": "أضف مواد",
+    "add_group": "أضف مجموعة",
+    "cancel": "إلغاء",
+    "close": "إغلاق",
+    "delete": "حذف"
+  },
+  "confirm": {
+    "delete": "هل أنت متأكد من حذف هذا العنصر؟"
+  },
+  "table": {
+    "name": "الاسم",
+    "course": "المساق",
+    "actions": "إجراءات"
+  },
+  "toast": {
+    "deleted": "تم الحذف بنجاح",
+    "delete_failed": "فشل في حذف العنصر"
+  },
+  "material_form": {
+    "title": "العنوان",
+    "author": "المؤلف",
+    "category": "القسم",
+    "course": "المساق",
+    "link": "الرابط",
+    "cover": "صورة الغلاف",
+    "placeholder_title": "أدخل عنوان المادة",
+    "placeholder_author": "المؤلف 1 & المؤلف 2",
+    "author_hint": "فصل بين المؤلفين باستخدام & (بدون مسافات)",
+    "placeholder_link": "https://example.com/your-link",
+    "select_category": "اختر القسم",
+    "select_course": "اختر المساق",
+    "error_required": "هذا الحقل مطلوب",
+    "error_select_course": "الرجاء اختيار مساق",
+    "error_invalid_url": "الرجاء إدخال رابط صالح",
+    "google_drive_hint": "أدخل أي رابط صالح",
+    "cover_optional": "اختياري",
+    "btn_submit": "إضافة المادة",
+    "success": "تمت إضافة المادة بنجاح",
+    "error_upload_cover": "فشل في تحميل صورة الغلاف"
+  },
+  "groups_form": {
+    "success": "تمت إضافة المجموعة بنجاح"
+  },
+  "articles_form": {
+    "title": "عنوان المقال",
+    "body": "محتوى المقال",
+    "name": "الاسم",
+    "placeholder_title": "أدخل عنوان المقال",
+    "placeholder_body": "اكتب محتوى المقال هنا...",
+    "placeholder_name": "اسم العرض",
+    "name_hint": "سيظهر كاسم المؤلف",
+    "error_required": "هذا الحقل مطلوب",
+    "success": "تم إرسال المقال بنجاح"
+  }
+}

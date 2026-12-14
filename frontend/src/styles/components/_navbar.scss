@@ -1,0 +1,17 @@
+@use "../variables" as *;
+
+.nav-item {
+  a {
+    text-decoration: none;
+    &.active {
+      color: $subtle-primary !important;
+    }
+    &:hover {
+      color: $subtle-primary !important;
+    }
+  }
+}
+
+.navbar-brand {
+  margin-right: 0 !important;
+}

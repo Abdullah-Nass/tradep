@@ -1,0 +1,53 @@
+@use "sass:map";
+@use "variables" as *;
+@use "components/navbar";
+@use "components/hero";
+@use "ui/button";
+@use "common";
+
+@use "bootstrap/scss/bootstrap" with (
+  $primary: $primary,
+  $font-family-sans-serif: "Poppins" sans-serif,
+  $theme-colors: map.merge(
+      (
+        "primary": $primary,
+        "secondary": $secondary,
+        "accent": $accent,
+        "inverse": $inverse,
+        "success": #198754,
+        "info": #0dcaf0,
+        "warning": #ffc107,
+        "danger": #dc3545,
+        "light": #f8f9fa,
+        "dark": #212529,
+      ),
+      (
+        "subtle-primary": $subtle-primary,
+        "subtle-secondary": $subtle-secondary,
+      )
+    )
+);
+
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap");
+
+html[lang="en"] {
+  --bs-body-font-family: "Poppins", sans-serif;
+}
+
+html[lang="ar"] {
+  --bs-body-font-family: "Cairo", sans-serif;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.navbar-nav,
+.nav {
+  padding-inline-start: 0;
+  padding-inline-end: 0;
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Translation Department Website",
+  "description": "An educational website for Translation students at Yarmouk University. Find book summaries, course materials, student groups, and faculty information.",
+  "seo_keywords": "Translation department at yarmouk university. students of Translation department",
+  "meta_desc": "An educational website for Translation students. book summaries. books. social media groups. infromation about teachers. references. Join Now to Make Your Journey Easier",
+  "hero_title": "Translation Dep. Website",
+  "hero_subtitle": "Guiding Translation students at Yarmouk University to find major's books, summaries, and students' groups.",
+  "actions": {
+    "share_book": "Share summary/book",
+    "share_article": "Share Article"
+  },
+  "sections": {
+    "materials_title": "Material",
+    "mandatory_courses": "Mandatory Courses",
+    "mandatory_courses_desc": "Translation department mandatory courses books, collected in one place for easy access.",
+    "elective_courses": "Elective Courses",
+    "elective_courses_desc": "Translation department elective courses books, collected in one place for easy access.",
+    "summaries_title": "Tenses Rule Summaries",
+    "summaries_desc": "Summaries of Translation department mandatory and elective courses, prepared by Tenses Rule group.",
+    "groups_title": "Groups",
+    "students_groups": "Students' Groups",
+    "groups_desc": "Students groups for educational purposes. It encourages students to collaborate, exchange knowledge and expertise, and strengthening their academic foundations.",
+    "articles_title": "Articles",
+    "dept_head_title": "Dr. Ra'fat Alrousan, Head of Department"
+  },
+  "groups": {
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "freshers": "2025 Freshers",
+    "freshers_wa_desc": "A WhatsApp group for freshers.",
+    "freshers_fb_desc": "A Facebook group for freshers.",
+    "mandatory_groups_title": "Requirement Courses' Groups",
+    "mandatory_groups_desc": "Students groups for department requirement courses",
+    "elective_groups_title": "Elective Courses' Groups",
+    "elective_groups_desc": "Students groups for department elective courses"
+  }
+}

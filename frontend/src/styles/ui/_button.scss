@@ -1,0 +1,57 @@
+@use "../variables" as *;
+
+.btn-primary {
+  color: white !important;
+  background-color: $primary !important;
+  border-color: $primary !important;
+  &:hover {
+    background: $primary-hover !important;
+  }
+}
+
+.btn-primary-outline {
+  color: $primary !important;
+  border-color: $primary !important;
+  &:hover {
+    color: white !important;
+    background: $primary !important;
+  }
+}
+
+.btn-secondary {
+  color: white !important;
+  background-color: $secondary !important;
+  border-color: $secondary !important;
+  &:hover {
+    background: $secondary-hover !important;
+  }
+}
+
+.btn-secondary-outline {
+  color: $secondary !important;
+  border-color: $secondary !important;
+  &:hover {
+    color: white !important;
+    background: $secondary !important;
+  }
+}
+
+.btn-ghost-danger {
+  color: $danger !important;
+  border-color: none !important;
+  &:hover {
+    background: $danger-muted !important;
+  }
+}
+
+.btn-ghost {
+  color: $primary !important;
+  border-color: none !important;
+  &:hover {
+    background: $ghost-faded !important;
+  }
+}
+
+a {
+  text-decoration: none !important;
+}

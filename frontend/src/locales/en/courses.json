@@ -1,0 +1,55 @@
+{
+  "categories": {
+    "mandatory": "Mandatory Courses",
+    "elective": "Elective Courses",
+    "mandatory_books": "Mandatory Books",
+    "mandatory_books_desc": "An educational website for Translation Department students at Yarmouk University: Discover a wide range of translation books and academic references for mandatory department courses. Save time with comprehensive educational resources ready for free download to support your studies.",
+    "elective_books": "Elective Books",
+    "elective_books_desc": "An educational website for Translation Department students at Yarmouk University: Discover a wide range of translation books and academic references for elective department courses. Save time with comprehensive educational resources ready for free download to support your studies.",
+    "tenses_rule_books": "Tenses Rule - Translation Department Summaries",
+    "tenses_rule_desc": "Course summaries for the Translation Department at Yarmouk University. Tenses Rule. Yarmouk University Translation Department books. Book downloads.",
+    "mandatory_groups": "Mandatory Groups",
+    "mandatory_groups_desc": "An educational website for Translation Department students at Yarmouk University: Join dedicated WhatsApp groups for mandatory department courses. Connect with your peers, share resources, and discuss educational topics to enhance your studies.",
+    "elective_groups": "Elective Groups",
+    "elective_groups_desc": "An educational website for Translation Department students at Yarmouk University: Join dedicated WhatsApp groups for elective department courses. Connect with your peers, share resources, and discuss educational topics to enhance your studies."
+  },
+  "books": {
+    "title": "Course Books",
+    "description": "Browse and download course books for the Translation Department at Yarmouk University. Find mandatory and elective course materials, plus Tenses Rule summaries."
+  },
+  "groups": {
+    "title": "Student Groups",
+    "description": "Join WhatsApp and Facebook groups for Translation Department courses at Yarmouk University. Connect with peers, share resources, and collaborate on studies."
+  },
+  "list": {
+    "TRA101": "English Grammar (1)",
+    "TRA102": "English Grammar (2)",
+    "TRA104": "Writing Paragraph in English",
+    "TRA105": "English Phonetics",
+    "TRA202": "Comparative Applied Grammar (1)",
+    "TRA208": "Advanced Reading in English",
+    "TRA210": "Introduction to English and Arabic Literature",
+    "TRA230": "General Translation (En-Ar)",
+    "TRA232": "General Translation (Ar-En)",
+    "TRA241": "Introduction to Translation Theories",
+    "TRA320": "Advanced Grammar in English",
+    "TRA206": "Writing Essay in English",
+    "TRA311": "Literary Translation",
+    "TRA312": "Audio-Visual Translation",
+    "TRA321": "Semantics and Pragmatics",
+    "TRA330": "Simultaneous and Consecutive Translation (En-Ar)",
+    "TRA331": "Simultaneous and Consecutive Translation (Ar-En)",
+    "TRA332": "Computer-Assisted Translation (CAT)",
+    "TRA333": "Legal Translation",
+    "TRA334": "Media Translation",
+    "TRA335": "Technical Translation",
+    "TRA430": "Discourse Analysis",
+    "TRA431": "Arabic Grammar in Translation (2)",
+    "TRA433": "Translation and Tourism",
+    "TRA412": "Short Stories Translation",
+    "TRA340": "Lexicography",
+    "TRA439": "Graduation Project",
+    "TRA438": "Religious Text Translation",
+    "TRA435": "A Special Topic in Translation"
+  }
+}

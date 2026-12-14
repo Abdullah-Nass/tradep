@@ -1,0 +1,52 @@
+{
+  "title": "Department Members",
+  "description": "Meet the faculty members of the Translation and Interpretation Department at Yarmouk University. Find their contact information, research interests, and office hours.",
+  "about_title": "About Translation Department",
+  "about_description": "Learn about the Translation Department at Yarmouk University: its history, vision, mission, and academic goals since its establishment in 2008.",
+  "head_of_department_title": "Head of Department",
+  "directory_title": "Translation and Interpretation Department Members",
+  "directory_subtitle": "Translation Department Members' Information. Yarmouk University",
+  "about": {
+    "title": "About Translation Department",
+    "vision_title": "Vision",
+    "vision_text": "Aspiring to make the Department a model both locally and regionally, while also contributing to the development of an academic programme and conducting academic research in Interpretation and Translation studies. Furthermore, preparing highly qualified graduates for the job market.",
+    "message_title": "Message",
+    "message_text": "The department works relentlessly to provide a high-quality education in Interpretation and Translation studies, as well as conducting academic research. In addition, contributing to social services through comprehensive educational processes that prepare competent and skilled graduates to help our society and address its humanitarian and developmental needs.",
+    "mission_title": "Mission",
+    "goals": {
+      "higher_ed": "Contributing to the advancement of higher education in Interpretation and Translation studies by applying modern teaching methods and fostering the acquisition of specialized skills.",
+      "developments": "Keeping pace with developments in Interpretation and Translation studies.",
+      "relations": "Enhancing academic and cultural relations with Translation Departments at various universities and institutes to develop our department and elevate its scientific standing.",
+      "postgrad": "Offering outstanding students opportunities to pursue their higher education in various fields of Translation Studies.",
+      "curriculum": "Improving and assessing Department's curriculum, study plan, and teaching methods to keep pace with the university's technological and technical developments.",
+      "foundation": "Providing students with a solid educational foundation to enhance the fundamental knowledge and researching skills, as well as enriching life experiences and essential computer skills for a lifelong learning.",
+      "cohesion": "Creating a cohesion between teaching and researching.",
+      "respect": "Emphasizing on respecting and appreciating others and their beliefs.",
+      "critical_thinking": "Helping students develop their critical thinking skills, power of observation, analytical skills, and proficiency in both verbal and written communication.",
+      "evaluation": "Continuously improving Department assessment methods to ensure the programme aligns with the Department and college's objectives.",
+      "research": "Contributing to academic research and seeking funded research projects to publish them locally and internationally.",
+      "networking": "Fostering local, regional, and international communication channels by attending and holding conferences, panel discussions, and seminars, as well as offering scholarships inside and outside of the country.",
+      "community": "Providing exceptional education, enhancing and sharing knowledge, and preparing a skilled workforce to contribute to Jordan's development.",
+      "excellence": "Offering workers and students the opportunity to achieve personal development and academic excellence in a refined and respectful manner."
+    },
+    "history_p1": "Translation department was established in the start of the 2008/2009 academic year, as the first of its kind in the public Jordanian universities. The Department was established due to the urgent need for qualified translators in various fields like written, oral, seminar, and conference translation. The Translation Department is dynamic and evolving since it has bachelor's and Master's degrees (M.A), where the latter was transferred from the English Language Department in the 2010/2011 academic year. The Department is planning to offer a (M.A.) in Interpretation and a Doctoral degree (Ph.D.) in Translation.",
+    "history_p2": "The programme combines theoretical and applied approaches. Consequently, the Department prepares graduates to work as professional translators since they are exposed to various types of texts like written, oral, and specialized translation, along with other theoretical and applied studies. The program includes many courses in Arabic and English languages skills. In addition, it includes courses in comparative and analytical linguistics, discourse analysis, and semantics. Also, students are exposed to computer-assisted translation tools (CAT).\n The programme focuses on enhancing students' interpretation and Translation skills. It helps them meet the growing demand for translators in the job market, both in Jordan and abroad. This is because of the rapid evolution of Information Technology (IT), which created a strong demand for translators across several industry sectors like media, private and public institutions, and local, regional, and international organizations. The Department holds panel discussions and seminars annually on oral and written Translation Studies to keep teachers and students up-to-date with industry knowledge. In Addition, a significant number of graduates of the Department are studying at prestigious universities in Jordan, the UK, and the USA to pursue their higher educations studies (M.A and Ph.D.). The lectures are delivered by elite Department members who graduated from universities in the USA, the UK, Australian, and Arab countries."
+  },
+  "members": {
+    "rafat_alrousan": "Dr. RA'FAT ALROUSAN",
+    "raidah_alramadan": "Dr. RAIDAH AL-RAMADAN",
+    "ahmad_alharahsheh": "Prof. AHMAD AL HARAHSHEH",
+    "mahmoud_kanakri": "Prof. MAHMOUD ALKANAKRI",
+    "fadia_huwari": "Ms. FADIA HUWARI",
+    "mona_malkawi": "Dr. MONA MALKAWI",
+    "bilal_sayaheen": "Dr. BILAL SAYAHEEN",
+    "ibrahim_darwish": "Dr. IBRAHIM DARWISH",
+    "mohammad_sarayrah": "Dr. MOHAMMAD A. D. AL-SARAYRAH",
+    "somia_alqudah": "Dr. SOMIA AL-QUDAH",
+    "mohammad_obeidat": "Dr. MOHAMMAD OBEIDAT",
+    "nansy_mosleh": "Dr. NANSY MOSLEH",
+    "anjad_mahasneh": "Prof. ANJAD MAHASNEH",
+    "mohammad_alkaran": "Prof. MOHAMMAD AL-KARAN",
+    "mohammed_albatineh": "Dr. MOHAMMED ALBATINEH"
+  }
+}
